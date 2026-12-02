@@ -1,0 +1,50 @@
+[
+ {
+  "subir_em": "2026-12-03",
+  "arquivo": "pins-04-12-a-05-12.csv",
+  "desde": "2026-12-03T14:45:00-03:00",
+  "ate": "2026-12-04T05:07:36-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-04-12-a-05-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-05",
+  "arquivo": "pins-06-12-a-07-12.csv",
+  "desde": "2026-12-04T20:45:00-03:00",
+  "ate": "2026-12-06T05:18:21-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-06-12-a-07-12.csv",
+  "pins": 54
+ },
+ {
+  "subir_em": "2026-12-07",
+  "arquivo": "pins-08-12-a-09-12.csv",
+  "desde": "2026-12-06T20:43:00-03:00",
+  "ate": "2026-12-08T05:06:43-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-08-12-a-09-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-09",
+  "arquivo": "pins-10-12-a-11-12.csv",
+  "desde": "2026-12-09T14:43:00-03:00",
+  "ate": "2026-12-10T05:07:36-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-10-12-a-11-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-11",
+  "arquivo": "pins-12-12-a-13-12.csv",
+  "desde": "2026-12-11T14:43:00-03:00",
+  "ate": "2026-12-12T05:18:21-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-12-12-a-13-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-13",
+  "arquivo": "pins-14-12-a-15-12.csv",
+  "desde": "2026-12-12T15:43:00-03:00",
+  "ate": "2026-12-14T05:12:30-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-14-12-a-15-12.csv",
+  "pins": 42
+ }
+]
