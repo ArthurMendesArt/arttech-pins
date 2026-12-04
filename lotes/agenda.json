@@ -46,5 +46,14 @@
   "ate": "2026-12-14T05:12:30-03:00",
   "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-14-12-a-15-12.csv",
   "pins": 42
+ },
+ {
+  "subir_em": "2026-12-05",
+  "arquivo": "teste-amazon-05-12.csv",
+  "desde": "2026-12-05T11:30:00-03:00",
+  "ate": "2026-12-05T13:00:00-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/teste-amazon-05-12.csv",
+  "pins": 4,
+  "obs": "teste do braco Amazon (decisao dele 04/12): 4 pins com link amazon.com.br?tag=arttcgpin-20; se entrarem, liga AMAZON_LIGADO no montar_lotes"
  }
 ]
