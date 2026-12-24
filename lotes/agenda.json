@@ -1,0 +1,34 @@
+[
+ {
+  "subir_em": "2026-12-24",
+  "arquivo": "pins-25-12-a-25-12.csv",
+  "desde": "2026-12-24T09:14:00-03:00",
+  "ate": "2026-12-25T05:03:21-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-25-12-a-25-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-25",
+  "arquivo": "pins-26-12-a-26-12.csv",
+  "desde": "2026-12-25T19:15:00-03:00",
+  "ate": "2026-12-26T05:03:48-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-26-12-a-26-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-26",
+  "arquivo": "pins-27-12-a-27-12.csv",
+  "desde": "2026-12-26T19:15:00-03:00",
+  "ate": "2026-12-27T05:09:10-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-27-12-a-27-12.csv",
+  "pins": 80
+ },
+ {
+  "subir_em": "2026-12-27",
+  "arquivo": "pins-28-12-a-28-12.csv",
+  "desde": "2026-12-27T11:45:00-03:00",
+  "ate": "2026-12-28T05:06:15-03:00",
+  "url": "https://raw.githubusercontent.com/ArthurMendesArt/arttech-pins/main/lotes/pins-28-12-a-28-12.csv",
+  "pins": 44
+ }
+]
